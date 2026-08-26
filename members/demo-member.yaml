@@ -1,0 +1,9 @@
+apiVersion: skillspace.dev/v1alpha1
+kind: Member
+metadata:
+  name: demo-member
+spec:
+  displayName: 데모 팀원
+  email: demo-member@skillroster.dev
+  role: member
+  joinedAt: 2026-08-26T10:12:17.571Z

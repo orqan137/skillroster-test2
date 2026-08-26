@@ -1,0 +1,10 @@
+apiVersion: skillspace.dev/v1alpha1
+kind: Team
+metadata:
+  name: skillroster-test2
+spec:
+  displayName: SkillRoster Test Team
+  defaultBranch: main
+  owners:
+    - demo-lead
+  createdAt: 2026-08-26T10:11:13.481Z

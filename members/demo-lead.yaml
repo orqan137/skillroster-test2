@@ -1,0 +1,9 @@
+apiVersion: skillspace.dev/v1alpha1
+kind: Member
+metadata:
+  name: demo-lead
+spec:
+  displayName: 데모 팀장
+  email: demo-lead@skillroster.dev
+  role: owner
+  joinedAt: 2026-08-26T10:11:13.481Z
